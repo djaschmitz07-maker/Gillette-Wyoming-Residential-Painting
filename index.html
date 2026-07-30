@@ -1,0 +1,1625 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gillette Wyoming Residential Painting - Gillette's Trusted House Painters</title>
+    <meta name="description" content="Gillette Wyoming Residential Painting provides superior house painting services in Gillette, Wyoming. Specializing in interior, exterior, cabinet painting, and drywall repair for residential properties. Get a free estimate today!">
+    <meta name="keywords" content="Gillette residential painting, Wyoming house painters, exterior house painting Gillette, interior painting Gillette, Gillette painting contractor, home painting Gillette, paint services Gillette, local painters Gillette, deck staining Gillette, cabinet painting Gillette, drywall repair Gillette, professional painters Gillette, quality painting Gillette, affordable painting Gillette, residential painting services Gillette, house painters near me Gillette, paint company Gillette, exterior house painters Gillette, interior house painters Gillette, fence painting Gillette, pressure washing Gillette">
+    <meta name="author" content="Gillette Wyoming Residential Painting">
+    <link rel="canonical" href="https://djaschmitz07-maker.github.io/Gillette-Wyoming-Residential-Painting/">
+    <style>
+        :root {
+            --primary-color: #2C3E50; /* Dark Blue/Gray - Professional */
+            --secondary-color: #D64545; /* Slightly muted Red - Action/Energy, easier on eyes */
+            --accent-color: #BDC3C7; /* Light Gray - Neutral */
+            --text-light: #ECF0F1; /* Off-white */
+            --text-dark: #34495E; /* Darker Blue/Gray */
+            --header-height: 80px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: var(--text-light);
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden; /* Prevent horizontal scroll from animations */
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 1rem 0;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+            height: var(--header-height);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            width: 90%;
+            max-width: 1200px;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: var(--text-light);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .logo:hover {
+            color: var(--secondary-color);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+        }
+
+        nav ul li {
+            margin-left: 25px;
+            position: relative; /* For dropdown */
+        }
+
+        nav ul li a {
+            color: var(--text-light);
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 1.1rem;
+            padding: 5px 0;
+            position: relative;
+            transition: color 0.3s ease;
+            display: block; /* Ensure padding works */
+        }
+
+        nav ul li a::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--secondary-color);
+            transition: width 0.3s ease;
+        }
+
+        nav ul li a:hover {
+            color: var(--secondary-color);
+        }
+
+        nav ul li a:hover::after,
+        nav ul li a.active::after {
+            width: 100%;
+        }
+
+        /* Dropdown for Services */
+        .dropdown-menu {
+            display: none;
+            position: absolute;
+            background-color: var(--primary-color);
+            min-width: 220px;
+            box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+            z-index: 1;
+            top: 100%; /* Position below the parent link */
+            left: 0;
+            padding: 10px 0;
+            border-radius: 0 0 5px 5px;
+        }
+
+        .dropdown-menu li {
+            margin: 0;
+        }
+
+        .dropdown-menu li a {
+            color: var(--text-light);
+            padding: 12px 15px;
+            text-decoration: none;
+            display: block;
+            text-align: left;
+            font-size: 1rem;
+            font-weight: normal;
+        }
+
+        .dropdown-menu li a::after {
+            display: none; /* Hide underline for dropdown items */
+        }
+
+        .dropdown-menu li a:hover {
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+        }
+
+        nav ul li.dropdown:hover .dropdown-menu {
+            display: block;
+        }
+
+        /* CSS Hamburger Icon */
+        .hamburger-icon {
+            display: none; /* Hidden by default on desktop */
+            flex-direction: column;
+            justify-content: space-around;
+            width: 30px; /* Adjust size as needed */
+            height: 25px;
+            cursor: pointer;
+            padding: 5px;
+            z-index: 1001; /* Ensure it's above other content */
+        }
+
+        .hamburger-icon .bar {
+            width: 100%;
+            height: 3px;
+            background-color: var(--text-light); /* White bars */
+            border-radius: 2px;
+            transition: all 0.3s ease-in-out;
+        }
+
+        .nav-menu.active {
+            transform: translateX(0);
+        }
+
+        main {
+            padding-top: var(--header-height); /* Offset for fixed header */
+        }
+
+        section {
+            padding: 80px 5%;
+            min-height: calc(100vh - var(--header-height));
+            display: none; /* Hidden by default for single-page navigation */
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+
+        section.active {
+            display: block;
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Full-width banner sections */
+        .hero-section, .service-page-section {
+            padding: 0; /* Remove padding for these specific sections */
+            min-height: auto; /* Adjust min-height as banner handles it */
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://via.placeholder.com/1920x1080/333333/FFFFFF?text=Gillette+Painting+Contractor+Hero') no-repeat center center/cover;
+            color: var(--text-light);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: calc(100vh - var(--header-height));
+            position: relative;
+            overflow: hidden;
+            transition: opacity 0.5s ease-out; /* For scroll fade */
+        }
+
+        .hero-content { /* New div for content inside hero */
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%; /* Add padding to the content inside */
+            height: 100%; /* Ensure it takes full height of banner */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+            animation: fadeInDown 1s ease-out;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            margin-bottom: 30px;
+            max-width: 800px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+            animation: fadeInUp 1s ease-out 0.3s forwards;
+            opacity: 0;
+        }
+
+        .cta-button { /* Unified CTA button style */
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-size: 1.2rem;
+            border-radius: 5px;
+            transition: background-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+            animation: fadeInUp 1s ease-out 0.6s forwards;
+            opacity: 0;
+            border: none;
+            cursor: pointer;
+            display: inline-block; /* For buttons that are links */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Initial subtle shadow */
+        }
+
+        .cta-button:hover {
+            background-color: #C0392B; /* Darker red */
+            transform: translateY(-7px) scale(1.02); /* More lift and slight scale */
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3); /* More pronounced shadow */
+        }
+
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .section-title {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            text-align: center;
+            margin-bottom: 50px;
+            position: relative;
+            padding-bottom: 15px;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            left: 50%;
+            bottom: 0;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 4px;
+            background-color: var(--secondary-color);
+            border-radius: 2px;
+        }
+
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        @media (min-width: 992px) { /* For larger screens, enforce 3 columns */
+            .content-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+        @media (max-width: 768px) { /* For medium screens, 2 columns */
+            .content-grid {
+                grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            }
+        }
+        @media (max-width: 480px) { /* For small screens, 1 column */
+            .content-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        /* NEW ANIMATION FOR CARDS AND SERVICE ITEMS */
+        .card, .service-item {
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            padding: 30px;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative; /* Needed for pseudo-element */
+            overflow: hidden; /* Hide overflow of pseudo-element */
+            border-bottom: 5px solid transparent; /* Initial transparent border */
+        }
+
+        .card:hover, .service-item:hover {
+            transform: translateY(-7px); /* More pronounced lift */
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15); /* More pronounced shadow */
+        }
+
+        .card::after, .service-item::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            height: 0; /* Start hidden */
+            background-color: var(--secondary-color); /* Color for the "paint stroke" */
+            transition: height 0.3s ease-out;
+            z-index: 2; /* Above card content */
+        }
+
+        .card:hover::after, .service-item:hover::after {
+            height: 8px; /* Expand to show the stroke */
+        }
+
+        .card h3, .service-item h3 {
+            color: var(--primary-color);
+            margin-bottom: 15px;
+            font-size: 1.6rem;
+            position: relative; /* Ensure text is above ::after */
+            z-index: 3;
+        }
+
+        .card p, .service-item p {
+            color: var(--text-dark);
+            font-size: 1rem;
+            position: relative; /* Ensure text is above ::after */
+            z-index: 3;
+        }
+        /* END NEW ANIMATION */
+
+
+        .about-content {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .about-text {
+            flex: 1;
+            min-width: 300px;
+            max-width: 600px;
+        }
+
+        .about-text h2 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 20px;
+        }
+
+        .about-text p {
+            margin-bottom: 15px;
+            color: var(--text-dark);
+        }
+
+        .about-image {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            text-align: center;
+        }
+
+        .about-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+            transition: transform 0.5s ease;
+        }
+
+        .about-image img:hover {
+            transform: scale(1.03);
+        }
+
+        .contact-form-container {
+            max-width: 700px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid var(--secondary-color);
+        }
+
+        .contact-form-container form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .contact-form-container input[type="text"],
+        .contact-form-container input[type="email"],
+        .contact-form-container input[type="tel"],
+        .contact-form-container textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid var(--accent-color);
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .contact-form-container input[type="text"]:focus,
+        .contact-form-container input[type="email"]:focus,
+        .contact-form-container input[type="tel"]:focus,
+        .contact-form-container textarea:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(214, 69, 69, 0.2); /* Secondary color with transparency */
+            outline: none;
+        }
+
+        .contact-form-container textarea {
+            min-height: 120px;
+            resize: vertical;
+        }
+
+        .contact-form-container button[type="submit"] {
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .contact-form-container button[type="submit"]:hover {
+            background-color: #C0392B; /* Darker red */
+            transform: translateY(-3px);
+        }
+
+        .contact-info-block {
+            text-align: center;
+            margin-top: 40px;
+            padding: 30px;
+            background-color: #f8f8f8;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+        }
+
+        .contact-info-block p {
+            font-size: 1.1rem;
+            margin-bottom: 10px;
+            color: var(--text-dark);
+        }
+
+        .contact-info-block a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .contact-info-block a:hover {
+            color: #C0392B; /* Darker red */
+            text-decoration: underline;
+        }
+
+        .reviews-section {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .review-form-container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+            border-top: 5px solid var(--secondary-color);
+            margin-bottom: 50px;
+        }
+
+        .review-form-container h3 {
+            font-size: 1.8rem;
+            color: var(--primary-color);
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .star-rating {
+            display: flex;
+            justify-content: center;
+            margin-bottom: 20px;
+            direction: rtl; /* For right-to-left star selection */
+        }
+
+        .star-rating input[type="radio"] {
+            display: none;
+        }
+
+        .star-rating label {
+            font-size: 2.5rem;
+            color: var(--accent-color);
+            cursor: pointer;
+            padding: 0 5px;
+            transition: color 0.2s ease;
+        }
+
+        .star-rating label:hover,
+        .star-rating label:hover ~ label,
+        .star-rating input[type="radio"]:checked ~ label {
+            color: gold;
+        }
+
+        .review-form-container input[type="text"],
+        .review-form-container input[type="email"],
+        .review-form-container textarea {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 20px;
+            border: 1px solid var(--accent-color);
+            border-radius: 5px;
+            font-size: 1rem;
+            transition: border-color 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .review-form-container input[type="text"]:focus,
+        .review-form-container input[type="email"]:focus,
+        .review-form-container textarea:focus {
+            border-color: var(--secondary-color);
+            box-shadow: 0 0 0 3px rgba(214, 69, 69, 0.2);
+            outline: none;
+        }
+
+        .review-form-container textarea {
+            min-height: 100px;
+            resize: vertical;
+        }
+
+        .review-form-container button[type="submit"] {
+            background-color: var(--secondary-color);
+            color: var(--text-light);
+            padding: 15px 25px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.3s ease;
+            width: 100%;
+        }
+
+        .review-form-container button[type="submit"]:hover {
+            background-color: #C0392B; /* Darker red */
+            transform: translateY(-3px);
+        }
+
+        .existing-reviews {
+            margin-top: 50px;
+        }
+
+        .existing-reviews h3 {
+            font-size: 2rem;
+            color: var(--primary-color);
+            margin-bottom: 30px;
+            text-align: center;
+        }
+
+        .review-item {
+            background-color: #ffffff;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+            margin-bottom: 20px;
+            border-left: 4px solid var(--accent-color);
+            transition: transform 0.3s ease, box-shadow 0.3s ease; /* Add transition for consistency */
+        }
+
+        .review-item:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+
+        .review-item .stars {
+            color: gold;
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+        }
+
+        .review-item .reviewer-name {
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .review-item .review-text {
+            color: var(--text-dark);
+            font-style: italic;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--text-light);
+            padding: 40px 5%;
+            text-align: center;
+            font-size: 0.9rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 30px;
+        }
+
+        .footer-section {
+            flex: 1;
+            min-width: 250px;
+            margin-bottom: 20px;
+            text-align: left;
+        }
+
+        .footer-section h4 {
+            font-size: 1.2rem;
+            color: var(--secondary-color);
+            margin-bottom: 15px;
+            position: relative;
+            padding-bottom: 5px;
+        }
+
+        .footer-section h4::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-color);
+        }
+
+        .footer-section p, .footer-section a {
+            color: var(--text-light);
+            text-decoration: none;
+            margin-bottom: 8px;
+            display: block;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: var(--secondary-color);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 20px;
+            margin-top: 30px;
+            text-align: center;
+            width: 100%;
+        }
+
+        /* Specific banner styles for service pages */
+        .service-banner {
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)) no-repeat center center/cover;
+            color: var(--text-light);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 40vh; /* Shorter banner for service pages */
+            position: relative;
+            overflow: hidden;
+            margin-bottom: 50px;
+            transition: opacity 0.5s ease-out; /* For scroll fade */
+        }
+
+        .service-banner-content { /* New div for content inside service banner */
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%; /* Add padding to the content inside */
+            height: 100%; /* Ensure it takes full height of banner */
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .service-banner h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7);
+        }
+
+        .service-banner p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
+        }
+
+        /* Media Queries for Responsiveness */
+        @media (max-width: 768px) {
+            .header-content {
+                width: 95%;
+            }
+
+            .logo {
+                font-size: 1.5rem;
+            }
+
+            nav ul {
+                display: none; /* Hide desktop nav */
+            }
+
+            .hamburger-icon {
+                display: flex; /* Show hamburger */
+            }
+
+            /* Hamburger animation for active state */
+            .hamburger-icon.active .bar:nth-child(1) {
+                transform: translateY(11px) rotate(45deg);
+            }
+            .hamburger-icon.active .bar:nth-child(2) {
+                opacity: 0;
+            }
+            .hamburger-icon.active .bar:nth-child(3) {
+                transform: translateY(-11px) rotate(-45deg);
+            }
+
+            /* Mobile Nav Menu (full screen overlay) */
+            .nav-menu {
+                display: flex;
+                flex-direction: column;
+                position: fixed;
+                top: var(--header-height);
+                left: 0;
+                width: 100%;
+                height: calc(100vh - var(--header-height));
+                background-color: var(--primary-color);
+                box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+                padding: 20px 0;
+                transform: translateX(-100%);
+                transition: transform 0.3s ease-in-out;
+                overflow-y: auto; /* Allow scrolling for many links */
+            }
+
+            .nav-menu.active {
+                transform: translateX(0);
+            }
+
+            .nav-menu li {
+                margin: 10px 0;
+                text-align: center;
+            }
+
+            .nav-menu li a {
+                font-size: 1.2rem;
+                padding: 10px 0;
+                display: block;
+            }
+
+            /* Mobile dropdown for services */
+            .dropdown-menu {
+                position: static; /* Remove absolute positioning */
+                display: none;
+                width: 100%;
+                background-color: rgba(0, 0, 0, 0.8); /* Slightly lighter for sub-items */
+                box-shadow: none;
+                padding: 0;
+                border-radius: 0;
+            }
+
+            .nav-menu li.dropdown.active .dropdown-menu {
+                display: block;
+            }
+
+            .dropdown-menu li a {
+                padding: 10px 20px;
+                font-size: 1.1rem;
+            }
+
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+
+            .hero p {
+                font-size: 1.2rem;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .about-content {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .about-image {
+                order: -1; /* Image above text on mobile */
+            }
+
+            .footer-content {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .footer-section {
+                text-align: center;
+                width: 100%;
+            }
+
+            .footer-section h4::after {
+                left: 50%;
+                transform: translateX(-50%);
+            }
+
+            .service-banner h2 {
+                font-size: 2rem;
+            }
+
+            .service-banner p {
+                font-size: 1rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero p {
+                font-size: 1rem;
+            }
+
+            .cta-button {
+                padding: 12px 25px;
+                font-size: 1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .card, .service-item, .review-form-container {
+                padding: 20px;
+            }
+
+            .star-rating label {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#" class="logo" onclick="showSection('home'); return false;">Gillette Wyoming Residential Painting</a>
+            <nav>
+                <div class="hamburger-icon" id="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li class="dropdown">
+                        <a href="#" class="nav-link" data-section="services-parent">Services <span style="font-size: 0.8em;">&#9662;</span></a>
+                        <ul class="dropdown-menu">
+                            <li><a href="#interior-house-painting" class="nav-link" data-section="interior-house-painting">Interior House Painting</a></li>
+                            <li><a href="#exterior-house-painting" class="nav-link" data-section="exterior-house-painting">Exterior House Painting</a></li>
+                            <li><a href="#cabinet-painting" class="nav-link" data-section="cabinet-painting">Cabinet Painting</a></li>
+                            <li><a href="#deck-fence-staining" class="nav-link" data-section="deck-fence-staining">Deck & Fence Staining</a></li>
+                            <li><a href="#drywall-repair-texturing" class="nav-link" data-section="drywall-repair-texturing">Drywall Repair & Texturing</a></li>
+                            <li><a href="#pressure-washing" class="nav-link" data-section="pressure-washing">Pressure Washing</a></li>
+                            <li><a href="#color-consultation" class="nav-link" data-section="color-consultation">Color Consultation</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="active hero-section">
+            <div class="hero">
+                <div class="hero-content">
+                    <h1>Transform Your Home with Gillette's Painting Experts</h1>
+                    <p>Gillette Wyoming Residential Painting delivers exceptional interior and exterior painting services. We bring color and life to your home with precision, quality, and a commitment to your satisfaction.</p>
+                    <button class="cta-button" onclick="showSection('contact'); return false;">Get a Free Painting Estimate Today!</button>
+                </div>
+            </div>
+
+            <div style="padding: 80px 5%; background-color: var(--text-light);">
+                <h2 class="section-title">Why Choose Gillette Wyoming Residential Painting?</h2>
+                <div class="content-grid">
+                    <div class="card">
+                        <h3>Local Expertise</h3>
+                        <p>Deep understanding of Gillette's climate and architectural styles, ensuring your paint job lasts and looks great.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Quality Craftsmanship</h3>
+                        <p>Our experienced painters use only premium paints and proven techniques for a flawless, durable finish every time.</p>
+                    </div>
+                    <div class="card">
+                        <h3>Customer Satisfaction</h3>
+                        <p>We prioritize clear communication, transparent pricing, and exceeding your expectations on every residential painting project.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="padding: 80px 5%; background-color: #ffffff;">
+                <h2 class="section-title">Our Core Painting Services</h2>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Interior Painting</h3>
+                        <p>Refresh your living spaces with expert interior painting, from single rooms to whole-house transformations.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Exterior Painting</h3>
+                        <p>Protect and beautify your home's exterior with durable, weather-resistant paint applications that enhance curb appeal.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Cabinet Painting</h3>
+                        <p>Give your kitchen or bathroom a cost-effective facelift with professional cabinet painting and refinishing.</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#interior-house-painting" class="cta-button" onclick="showSection('interior-house-painting'); return false;">View All Services</a>
+                </div>
+            </div>
+
+            <div style="padding: 80px 5%; background-color: var(--text-light);">
+                <h2 class="section-title">What Our Clients Say</h2>
+                <div class="content-grid">
+                    <div class="review-item">
+                        <div class="stars">★★★★★</div>
+                        <p class="reviewer-name">John D. from Gillette</p>
+                        <p class="review-text">"Gillette Wyoming Residential Painting did an exceptional job on our exterior house painting. Professional, efficient, and the quality is outstanding!"</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="stars">★★★★★</div>
+                        <p class="reviewer-name">Sarah P. from Wright</p>
+                        <p class="review-text">"Our interior painting project was handled with care and precision. The team was friendly and transformed our living room perfectly. Highly recommend!"</p>
+                    </div>
+                    <div class="review-item">
+                        <div class="stars">★★★★★</div>
+                        <p class="reviewer-name">Mike R. from Rozet</p>
+                        <p class="review-text">"The cabinet painting service was flawless. It looks like a brand new kitchen without the cost of replacement. Gillette Wyoming Residential Painting is a reliable choice!"</p>
+                    </div>
+                </div>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#reviews" class="cta-button" onclick="showSection('reviews'); return false;">Read More Reviews</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Individual Service Sections -->
+        <section id="interior-house-painting" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/555555/FFFFFF?text=Interior+House+Painting+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Interior House Painting in Gillette, WY</h2>
+                    <p>Transform your living spaces with fresh colors and a flawless finish. Our expert interior painters bring your vision to life.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Expert Interior Painting Services</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">At Gillette Wyoming Residential Painting, we understand that interior painting is more than just applying color; it's about creating an atmosphere that reflects your style and enhances your home's comfort. Our skilled team provides meticulous preparation, precise application, and thorough cleanup, ensuring a beautiful and lasting finish for every room.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Walls & Ceilings</h3>
+                        <p>From vibrant accent walls to crisp, clean ceilings, we handle all interior surfaces with care, delivering smooth, even coats of paint.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Trim & Doors</h3>
+                        <p>We pay close attention to detail on all trim work, baseboards, crown molding, and doors, ensuring sharp lines and a polished look.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Color Consultation</h3>
+                        <p>Unsure about colors? Our experts offer professional color consultation to help you choose the perfect palette to complement your home's aesthetic and lighting.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Drywall Repair & Prep</h3>
+                        <p>Before painting, we meticulously repair any drywall imperfections, cracks, or holes, ensuring a perfectly smooth canvas for your new paint.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Wallpaper Removal</h3>
+                        <p>Ready for a change? We expertly remove old wallpaper, prepare the walls, and prime them for a fresh coat of paint.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Low VOC & Eco-Friendly Options</h3>
+                        <p>We offer a selection of low VOC (Volatile Organic Compound) and eco-friendly paint options for a healthier indoor environment.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Ready to refresh your home's interior? Contact Gillette Wyoming Residential Painting today for a free estimate on our professional interior painting services in Gillette, WY.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Request a Free Interior Painting Estimate</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="exterior-house-painting" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/444444/FFFFFF?text=Exterior+House+Painting+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Exterior House Painting in Gillette, WY</h2>
+                    <p>Boost your home's curb appeal and protect it from the elements with our durable exterior painting solutions.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Professional Exterior Painting Services</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">Your home's exterior is its first line of defense against Gillette's weather and the first impression visitors get. Gillette Wyoming Residential Painting provides comprehensive exterior painting services designed to protect your investment and enhance its beauty. We use high-quality, weather-resistant paints and meticulous preparation techniques to ensure a long-lasting, vibrant finish.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Full Exterior Repaints</h3>
+                        <p>Complete transformation of your home's exterior, including siding, trim, doors, and windows, with expert preparation and application.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Siding Painting (Vinyl, Wood, Fiber Cement)</h3>
+                        <p>Specialized painting for various siding materials, ensuring proper adhesion and a durable finish that stands up to the elements.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Trim & Fascia Painting</h3>
+                        <p>Detailed painting of all exterior trim, fascia boards, soffits, and architectural details for a crisp, finished look.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Deck & Fence Painting/Staining</h3>
+                        <p>Protect and beautify your outdoor living spaces with professional deck and fence painting or staining services.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Pressure Washing & Surface Prep</h3>
+                        <p>Thorough pressure washing to remove dirt, mildew, and loose paint, followed by scraping, sanding, and priming for optimal paint adhesion.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Minor Wood Rot & Siding Repair</h3>
+                        <p>We address minor wood rot, cracks, and siding imperfections before painting to ensure a smooth, sound surface.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Give your home the protection and beauty it deserves. Contact Gillette Wyoming Residential Painting for a free exterior painting estimate in Gillette, WY.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Schedule Exterior Painting Service</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="cabinet-painting" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/666666/FFFFFF?text=Cabinet+Painting+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Cabinet Painting & Refinishing in Gillette, WY</h2>
+                    <p>Revitalize your kitchen or bathroom with a fresh, modern look through our expert cabinet painting services.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Transform Your Cabinets with a Fresh Coat</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">Replacing cabinets can be a costly and time-consuming endeavor. Gillette Wyoming Residential Painting offers a cost-effective and stunning alternative: professional cabinet painting and refinishing. We meticulously prepare, prime, and paint your existing cabinets, giving them a durable, factory-like finish that breathes new life into your kitchen, bathroom, or built-ins.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Kitchen Cabinet Painting</h3>
+                        <p>Give your kitchen a complete makeover with expertly painted cabinets, enhancing brightness and modernizing your space.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Bathroom Vanity Painting</h3>
+                        <p>Update your bathroom's look with freshly painted vanities, creating a cohesive and stylish aesthetic.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Built-In & Bookshelf Painting</h3>
+                        <p>We also paint built-in shelving, bookcases, and other custom millwork to match your home's new color scheme.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Detailed Preparation Process</h3>
+                        <p>Our process includes thorough cleaning, degreasing, sanding, and priming to ensure optimal adhesion and a smooth, lasting finish.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>High-Quality, Durable Finishes</h3>
+                        <p>We use premium, hard-wearing paints specifically designed for cabinets, offering excellent durability and easy cleaning.</p>
+                    </div >
+                    <div class="service-item">
+                        <h3>Hardware Removal & Reinstallation</h3>
+                        <p>All hardware is carefully removed before painting and reinstalled upon completion for a professional, seamless result.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Discover the dramatic difference cabinet painting can make. Contact Gillette Wyoming Residential Painting for a free consultation and estimate in Gillette, WY.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Get a Free Cabinet Painting Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="deck-fence-staining" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/777777/FFFFFF?text=Deck+Fence+Staining+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Deck & Fence Staining in Gillette, WY</h2>
+                    <p>Protect and enhance your outdoor wooden structures with our professional staining and sealing services.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Expert Deck & Fence Staining Solutions</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">Decks and fences are exposed to the full force of Wyoming's weather, making regular staining and sealing crucial for their longevity and appearance. Gillette Wyoming Residential Painting offers professional deck and fence staining services that protect your wood from moisture, UV rays, and rot, while enhancing its natural beauty or giving it a fresh new color.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Deck Staining & Sealing</h3>
+                        <p>We clean, prepare, and apply high-quality stains and sealants to your deck, protecting it from weathering and foot traffic while restoring its appeal.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Fence Staining & Painting</h3>
+                        <p>Extend the life of your fence and improve your property's perimeter with professional staining or painting, offering both protection and aesthetic enhancement.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Wood Restoration</h3>
+                        <p>For older, weathered wood, we provide restoration services including cleaning, sanding, and minor repairs to prepare the surface for optimal staining.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Pressure Washing & Prep</h3>
+                        <p>Thorough pressure washing removes dirt, mildew, and old finishes, creating a clean and porous surface for maximum stain absorption.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Variety of Stain Colors & Finishes</h3>
+                        <p>Choose from a wide range of transparent, semi-transparent, and solid stains to achieve the perfect look and level of protection for your wood.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Long-Lasting Protection</h3>
+                        <p>Our premium stains and sealers are chosen for their durability and ability to withstand Gillette's harsh climate, providing years of protection.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Keep your outdoor living spaces looking their best. Contact Gillette Wyoming Residential Painting for a free deck and fence staining estimate in Gillette, WY.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Discuss Your Staining Project</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="drywall-repair-texturing" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/888888/FFFFFF?text=Drywall+Repair+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Drywall Repair & Texturing in Gillette, WY</h2>
+                    <p>Achieve perfectly smooth walls and ceilings, ready for a flawless paint finish, with our expert drywall services.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Seamless Drywall Repair & Finishing</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">A beautiful paint job starts with a perfect surface. Gillette Wyoming Residential Painting offers comprehensive drywall repair and texturing services to ensure your walls and ceilings are smooth, even, and ready for paint. From minor dents to significant holes, our skilled team meticulously repairs and finishes drywall to blend seamlessly with your existing surfaces.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Hole & Crack Repair</h3>
+                        <p>We expertly patch and repair holes of all sizes, from nail pops to larger damage, and seamlessly fix cracks in walls and ceilings.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Water Damage Repair</h3>
+                        <p>Address and repair drywall damaged by water leaks, ensuring structural integrity and preventing mold growth before painting.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Drywall Installation (Small Areas)</h3>
+                        <p>For small renovation projects or additions, we can install new drywall sections, ensuring a professional and smooth finish.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Texture Matching & Application</h3>
+                        <p>Whether you need to match an existing texture (e.g., knockdown, orange peel) or apply a new one, our experts ensure a consistent and professional look.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Smooth Wall Finishing</h3>
+                        <p>For a modern, sleek look, we can smooth out textured walls and ceilings, preparing them for a perfectly flat paint finish.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Priming for Paint</h3>
+                        <p>After repairs and texturing, we apply high-quality primer to ensure optimal paint adhesion and a uniform final color.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Don't let damaged drywall detract from your home's beauty. Contact Gillette Wyoming Residential Painting for expert drywall repair and texturing services in Gillette, WY.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Plan Your Drywall Project</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="pressure-washing" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/999999/FFFFFF?text=Pressure+Washing+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Professional Pressure Washing Services in Gillette, WY</h2>
+                    <p>Prepare your surfaces for painting or simply refresh your home's exterior with our effective pressure washing.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Thorough Pressure Washing for a Clean Exterior</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">A clean surface is essential for a long-lasting paint job and a beautiful home. Gillette Wyoming Residential Painting offers professional pressure washing services to remove dirt, grime, mildew, and loose paint from your home's exterior. Whether as a standalone service or as preparation for painting, our team ensures a deep clean without damaging your property.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>House Siding Pressure Wash</h3>
+                        <p>Safely and effectively clean all types of house siding, including vinyl, aluminum, brick, and stucco, removing years of buildup.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Deck & Patio Cleaning</h3>
+                        <p>Restore the look of your wooden or concrete decks and patios, removing dirt, algae, and mildew to make them safe and inviting.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Driveway & Walkway Cleaning</h3>
+                        <p>Eliminate oil stains, dirt, and grime from concrete driveways and walkways, significantly improving your property's curb appeal.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Fence Cleaning</h3>
+                        <p>Prepare your fences for staining or simply refresh their appearance by removing dirt and organic growth.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Pre-Painting Surface Preparation</h3>
+                        <p>Our pressure washing service is an ideal first step for any exterior painting project, ensuring optimal adhesion and a superior finish.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Safe & Effective Techniques</h3>
+                        <p>We use appropriate pressure settings and cleaning solutions for each surface to ensure a thorough clean without causing damage.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Give your property a fresh start with professional pressure washing. Contact Gillette Wyoming Residential Painting in Gillette, WY, for a free estimate.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Request a Pressure Washing Quote</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="color-consultation" class="service-page-section">
+            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/AAAAAA/FFFFFF?text=Color+Consultation+Gillette');">
+                <div class="service-banner-content">
+                    <h2>Professional Color Consultation in Gillette, WY</h2>
+                    <p>Find the perfect palette for your home with expert guidance from our experienced color consultants.</p>
+                </div>
+            </div>
+            <div style="max-width: 900px; margin: 0 auto; padding: 0 5%;">
+                <h2 class="section-title">Expert Guidance for Your Perfect Palette</h2>
+                <p style="margin-bottom: 20px; color: var(--text-dark);">Choosing the right paint colors can be overwhelming, but it's crucial for achieving the desired look and feel for your home. Gillette Wyoming Residential Painting offers professional color consultation services to help you navigate the vast world of colors. Our experts consider lighting, existing furnishings, architectural style, and your personal preferences to recommend a palette that you'll love for years to come.</p>
+                <div class="content-grid">
+                    <div class="service-item">
+                        <h3>Interior Color Selection</h3>
+                        <p>We help you select colors that create the desired mood and flow throughout your home's interior, considering natural and artificial light.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Exterior Color Schemes</h3>
+                        <p>Choose exterior colors that complement your home's architecture, landscaping, and neighborhood, enhancing curb appeal and value.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Personalized Recommendations</h3>
+                        <p>Our consultants work closely with you to understand your style, preferences, and functional needs, providing tailored color suggestions.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Understanding Undertones</h3>
+                        <p>We guide you through the complexities of paint undertones, ensuring your chosen colors look harmonious in different lighting conditions.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Visualizing Your Space</h3>
+                        <p>We can help you visualize how different colors will look in your space, reducing uncertainty and ensuring confidence in your choices.</p>
+                    </div>
+                    <div class="service-item">
+                        <h3>Coordinating with Existing Elements</h3>
+                        <p>Ensure your new paint colors seamlessly integrate with your furniture, flooring, countertops, and other fixed elements.</p>
+                    </div>
+                </div>
+                <p style="margin-top: 40px; color: var(--text-dark);">Make your color choices with confidence. Schedule a professional color consultation with Gillette Wyoming Residential Painting in Gillette, WY, and let us help you create your dream home.</p>
+                <div style="text-align: center; margin-top: 50px;">
+                    <a href="#contact" class="cta-button" onclick="showSection('contact'); return false;">Book a Color Consultation</a>
+                </div>
+            </div>
+        </section>
+        <!-- End Individual Service Sections -->
+
+        <section id="about">
+            <h2 class="section-title">About Gillette Wyoming Residential Painting</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h2>Your Local Gillette Painting Experts</h2>
+                    <p>Gillette Wyoming Residential Painting is a locally owned and operated painting company proudly serving Gillette, Wyoming, and the surrounding communities. With years of experience in the industry, we have built a reputation for reliability, quality, and exceptional customer service.</p>
+                    <p>Our mission is simple: to provide the highest standard of residential painting services, ensuring the beauty, protection, and longevity of your home's interior and exterior. We understand the unique challenges that Wyoming's climate presents to painted surfaces, and we are equipped with the knowledge and expertise to deliver solutions that stand the test of time.</p>
+                    <p>We believe in transparency, integrity, and open communication. From your initial consultation to the completion of your project, you can expect clear explanations, honest assessments, and a commitment to your satisfaction. Our team of skilled and certified painters is dedicated to delivering superior craftsmanship on every job, big or small.</p>
+                    <p>At Gillette Wyoming Residential Painting, we're not just applying paint; we're building relationships within our community. We are fully licensed and insured, giving you peace of mind that your property is in capable hands. Choose Gillette Wyoming Residential Painting for a dependable, professional, and friendly painting experience.</p>
+                </div>
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/800x600/CCCCCC/333333?text=Gillette+Painting+Team+Working" alt="Gillette Wyoming Residential Painting Team working on a house exterior in Gillette, Wyoming">
+                </div>
+            </div>
+        </section>
+
+        <section id="reviews">
+            <h2 class="section-title">Customer Reviews & Testimonials</h2>
+            <div class="reviews-section">
+                <div class="review-form-container">
+                    <h3>Leave Us a Review!</h3>
+                    <p style="text-align: center; margin-bottom: 20px; color: var(--text-dark);">Your feedback helps us improve and lets others know about our quality service.</p>
+                    <form id="review-submission-form">
+                        <input type="text" id="reviewer-name" placeholder="Your Name" required>
+                        <input type="email" id="reviewer-email" placeholder="Your Email (Optional)">
+
+                        <div class="star-rating">
+                            <input type="radio" id="star5" name="rating" value="5" required><label for="star5" title="5 stars">★</label>
+                            <input type="radio" id="star4" name="rating" value="4"><label for="star4" title="4 stars">★</label>
+                            <input type="radio" id="star3" name="rating" value="3"><label for="star3" title="3 stars">★</label>
+                            <input type="radio" id="star2" name="rating" value="2"><label for="star2" title="2 stars">★</label>
+                            <input type="radio" id="star1" name="rating" value="1"><label for="star1" title="1 star">★</label>
+                        </div>
+                        <textarea id="review-message" placeholder="Share your experience with us..." required></textarea>
+                        <button type="submit">Submit Review</button>
+                    </form>
+                </div>
+
+                <div class="existing-reviews" id="existing-reviews-list">
+                    <h3>What Our Valued Customers Say</h3>
+                    <!-- Reviews will be loaded here by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2 class="section-title">Contact Gillette Wyoming Residential Painting</h2>
+            <div class="contact-form-container">
+                <p style="text-align: center; margin-bottom: 30px; color: var(--text-dark);">Have questions or need a free estimate? Fill out the form below and we'll get back to you promptly!</p>
+                <form action="https://formsubmit.co/d.j.a.schmitz07@gmail.com" method="POST">
+                    <input type="hidden" name="_subject" value="New Website Contact Form Submission - Residential Painting!">
+                    <input type="hidden" name="_template" value="table">
+                    <input type="hidden" name="_captcha" value="false">
+
+                    <input
+                        type="text"
+                        name="first_name"
+                        placeholder="First Name"
+                        required
+                    >
+
+                    <input
+                        type="text"
+                        name="last_name"
+                        placeholder="Last Name"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Email"
+                        required
+                    >
+
+                    <input
+                        type="tel"
+                        name="phone"
+                        placeholder="Phone Number"
+                    >
+
+                    <textarea
+                        name="message"
+                        placeholder="Your Message"
+                    ></textarea>
+
+                    <button type="submit">
+                        Submit
+                    </button>
+                </form>
+            </div>
+            <div class="contact-info-block">
+                <p><strong>Phone:</strong> <a href="tel:307-414-6029">307-414-6029</a></p>
+                <p><strong>Email:</strong> <a href="mailto:d.j.a.schmitz07@gmail.com">d.j.a.schmitz07@gmail.com</a></p>
+                <p><strong>Location:</strong> Serving Gillette, WY and surrounding areas.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>Gillette Wyoming Residential Painting</h4>
+                <p>Your trusted partner for all residential painting needs in Gillette, Wyoming.</p>
+                <p>&copy; 2023 Gillette Wyoming Residential Painting. All rights reserved.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <a href="#home" onclick="showSection('home'); return false;">Home</a>
+                <a href="#interior-house-painting" onclick="showSection('interior-house-painting'); return false;">Interior House Painting</a>
+                <a href="#exterior-house-painting" onclick="showSection('exterior-house-painting'); return false;">Exterior House Painting</a>
+                <a href="#cabinet-painting" onclick="showSection('cabinet-painting'); return false;">Cabinet Painting</a>
+                <a href="#deck-fence-staining" onclick="showSection('deck-fence-staining'); return false;">Deck & Fence Staining</a>
+                <a href="#drywall-repair-texturing" onclick="showSection('drywall-repair-texturing'); return false;">Drywall Repair & Texturing</a>
+                <a href="#pressure-washing" onclick="showSection('pressure-washing'); return false;">Pressure Washing</a>
+                <a href="#color-consultation" onclick="showSection('color-consultation'); return false;">Color Consultation</a>
+                <a href="#about" onclick="showSection('about'); return false;">About Us</a>
+                <a href="#reviews" onclick="showSection('reviews'); return false;">Reviews</a>
+                <a href="#contact" onclick="showSection('contact'); return false;">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Phone: <a href="tel:307-414-6029">307-414-6029</a></p>
+                <p>Email: <a href="mailto:d.j.a.schmitz07@gmail.com">d.j.a.schmitz07@gmail.com</a></p>
+                <p>Gillette, WY</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>Built with passion for Gillette, Wyoming.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('main section');
+            const hamburger = document.getElementById('hamburger');
+            const navMenu = document.getElementById('nav-menu');
+            const dropdownParent = document.querySelector('li.dropdown > .nav-link');
+            const dropdownMenu = document.querySelector('.dropdown-menu');
+            const reviewForm = document.getElementById('review-submission-form');
+            const existingReviewsList = document.getElementById('existing-reviews-list');
+
+            const heroSection = document.getElementById('home');
+            const heroBanner = heroSection ? heroSection.querySelector('.hero') : null;
+            const serviceBanners = document.querySelectorAll('.service-banner');
+
+            // Default reviews (can be expanded)
+            const defaultReviews = [
+                { name: "Emily S.", rating: 5, text: "Gillette Wyoming Residential Painting transformed our home's exterior. They were incredibly professional, efficient, and the quality is outstanding! Highly recommend their services in Gillette!" },
+                { name: "David K.", rating: 5, text: "Had our interior painted, and the results are fantastic. Gillette Wyoming Residential Painting came out, quickly identified our needs, and delivered perfectly. Their attention to detail is exceptional. A reliable painting company in Gillette, WY!" },
+                { name: "Jessica L.", rating: 5, text: "We used Gillette Wyoming Residential Painting for our kitchen cabinets. The project was completed on time and within budget. The team was knowledgeable and very easy to work with. Excellent work!" },
+                { name: "Mark T.", rating: 4, text: "Good service overall. The deck staining was done well, and the communication was clear. Would use them again for future painting needs." },
+                { name: "Samantha R.", rating: 5, text: "From the initial quote to the final cleanup, Gillette Wyoming Residential Painting was fantastic. They explained everything thoroughly and delivered beautiful new paint. So glad we chose them!" }
+            ];
+
+            // Function to render stars
+            function renderStars(rating) {
+                let stars = '';
+                for (let i = 0; i < 5; i++) {
+                    stars += (i < rating) ? '★' : '☆';
+                }
+                return stars;
+            }
+
+            // Function to load reviews from localStorage or use defaults
+            function loadReviews() {
+                const storedReviews = localStorage.getItem('gilletteWyPaintingReviews');
+                return storedReviews ? JSON.parse(storedReviews) : defaultReviews;
+            }
+
+            // Function to save reviews to localStorage
+            function saveReviews(reviews) {
+                localStorage.setItem('gilletteWyPaintingReviews', JSON.stringify(reviews));
+            }
+
+            // Function to display reviews
+            function displayReviews() {
+                const reviews = loadReviews();
+                existingReviewsList.innerHTML = '<h3>What Our Valued Customers Say</h3>'; // Clear existing
+                reviews.forEach(review => {
+                    const reviewItem = document.createElement('div');
+                    reviewItem.classList.add('review-item');
+                    reviewItem.innerHTML = `
+                        <div class="stars">${renderStars(review.rating)}</div>
+                        <p class="reviewer-name">${review.name}</p>
+                        <p class="review-text">"${review.text}"</p>
+                    `;
+                    existingReviewsList.appendChild(reviewItem);
+                });
+            }
+
+            // Function to handle banner fading on scroll
+            function handleScrollFade() {
+                const scrollPosition = window.scrollY;
+                const fadeStart = 0;
+                const fadeEnd = window.innerHeight * 0.8; // Fade out completely when scrolled 80% of viewport height
+
+                // Hero banner fade
+                if (heroBanner && heroSection.classList.contains('active')) {
+                    let opacity = 1;
+                    if (scrollPosition > fadeStart) {
+                        opacity = 1 - (scrollPosition - fadeStart) / (fadeEnd - fadeStart);
+                        opacity = Math.max(0, opacity);
+                    }
+                    heroBanner.style.opacity = opacity;
+                }
+
+                // Active service banner fade
+                const activeSection = document.querySelector('main section.active');
+                if (activeSection && activeSection.classList.contains('service-page-section')) {
+                    const activeBanner = activeSection.querySelector('.service-banner');
+                    if (activeBanner) {
+                        let opacity = 1;
+                        if (scrollPosition > fadeStart) {
+                            opacity = 1 - (scrollPosition - fadeStart) / (fadeEnd - fadeStart);
+                            opacity = Math.max(0, opacity);
+                        }
+                        activeBanner.style.opacity = opacity;
+                    }
+                }
+            }
+
+            // Function to show a specific section and hide others
+            window.showSection = function(sectionId) {
+                sections.forEach(section => {
+                    section.classList.remove('active');
+                });
+                const targetSection = document.getElementById(sectionId);
+                if (targetSection) {
+                    targetSection.classList.add('active');
+                }
+
+                // Update active class for navigation links
+                navLinks.forEach(link => {
+                    link.classList.remove('active');
+                    if (link.getAttribute('data-section') === sectionId) {
+                        link.classList.add('active');
+                    }
+                    // Also handle active state for parent dropdown if a sub-link is active
+                    if (link.closest('.dropdown') && link.closest('.dropdown').querySelector(`[data-section="${sectionId}"]`)) {
+                        link.closest('.dropdown').querySelector('.nav-link').classList.add('active');
+                    }
+                });
+
+                // Close mobile menu if open
+                if (navMenu.classList.contains('active')) {
+                    navMenu.classList.remove('active');
+                    hamburger.classList.remove('active');
+                    // Also close mobile dropdowns
+                    document.querySelectorAll('.dropdown.active').forEach(d => d.classList.remove('active'));
+                }
+
+                // Reset opacity for all banners when a new section is shown
+                if (heroBanner) heroBanner.style.opacity = 1;
+                serviceBanners.forEach(banner => banner.style.opacity = 1);
+
+                // Scroll to the top of the main content area, accounting for fixed header
+                window.scrollTo({
+                    top: 0,
+                    behavior: 'smooth'
+                });
+
+                // Immediately apply scroll fade if not at top after showing section
+                handleScrollFade();
+            };
+
+            // Event listeners for navigation links
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    const sectionId = this.getAttribute('data-section');
+                    if (sectionId === 'services-parent') { // Prevent direct navigation for dropdown parent
+                        e.preventDefault();
+                        // For mobile, toggle dropdown visibility
+                        if (window.innerWidth <= 768) {
+                            this.closest('.dropdown').classList.toggle('active');
+                        }
+                    } else {
+                        e.preventDefault();
+                        showSection(sectionId);
+                    }
+                });
+            });
+
+            // Hamburger menu toggle
+            hamburger.addEventListener('click', function() {
+                navMenu.classList.toggle('active');
+                hamburger.classList.toggle('active');
+            });
+
+            // Initial load: show home section and display reviews
+            showSection('home');
+            displayReviews();
+            window.addEventListener('scroll', handleScrollFade);
+
+            // Review form submission handler
+            reviewForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+
+                const name = document.getElementById('reviewer-name').value;
+                const email = document.getElementById('reviewer-email').value; // Not used for display, but good to capture
+                const ratingInput = document.querySelector('input[name="rating"]:checked');
+                const rating = ratingInput ? parseInt(ratingInput.value) : 0;
+                const message = document.getElementById('review-message').value;
+
+                if (name && rating && message) {
+                    const newReview = {
+                        name: name,
+                        rating: rating,
+                        text: message
+                    };
+
+                    const reviews = loadReviews();
+                    reviews.unshift(newReview); // Add new review to the beginning
+                    saveReviews(reviews);
+                    displayReviews(); // Re-render all reviews
+
+                    // Clear form
+                    reviewForm.reset();
+                    document.querySelectorAll('.star-rating input').forEach(input => input.checked = false);
+                } else {
+                    alert('Please fill in your name, rating, and review message.');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
