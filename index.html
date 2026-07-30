@@ -204,7 +204,7 @@
         }
 
         .hero {
-            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://via.placeholder.com/1920x1080/333333/FFFFFF?text=Gillette+Painting+Contractor+Hero') no-repeat center center/cover;
+            background: linear-gradient(rgba(0, 0, 0, 0.75), rgba(0, 0, 0, 0.75)), url('https://www.donerightpaintingcs.com/wp-content/uploads/2025/04/Understanding-Residential-Painting.png') no-repeat center center/cover;
             color: var(--text-light);
             text-align: center;
             display: flex;
@@ -732,6 +732,26 @@
             text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.7);
         }
 
+        /* Paint Splash Effect */
+        .paint-splash {
+            position: fixed;
+            width: 80px; /* Base size, will randomize */
+            height: 80px; /* Base size, will randomize */
+            border-radius: 50% 30% 40% 60% / 60% 40% 50% 30%; /* Blob shape */
+            filter: blur(5px); /* Soft edge */
+            opacity: 0; /* Start hidden */
+            transform: scale(0); /* Start small */
+            transition: transform 0.5s ease-out, opacity 1s ease-in-out 9s; /* Scale up quickly, fade out slowly after 9s delay */
+            pointer-events: none; /* Don't block clicks */
+            z-index: 999; /* Above content, below header (header is 1000) */
+            will-change: transform, opacity; /* Optimize animations */
+        }
+
+        .paint-splash.active {
+            opacity: 1;
+            transform: scale(1); /* Scale to full size */
+        }
+
         /* Media Queries for Responsiveness */
         @media (max-width: 768px) {
             .header-content {
@@ -994,7 +1014,7 @@
 
         <!-- Individual Service Sections -->
         <section id="interior-house-painting" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/555555/FFFFFF?text=Interior+House+Painting+Gillette');">
+            <div class="service-banner" style="background-image: url('https://www.soup.io/wp-content/uploads/2024/10/What-is-the-Importance-of-Painting-in-Your-Room.jpg');">
                 <div class="service-banner-content">
                     <h2>Interior House Painting in Gillette, WY</h2>
                     <p>Transform your living spaces with fresh colors and a flawless finish. Our expert interior painters bring your vision to life.</p>
@@ -1037,7 +1057,7 @@
         </section>
 
         <section id="exterior-house-painting" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/444444/FFFFFF?text=Exterior+House+Painting+Gillette');">
+            <div class="service-banner" style="background-image: url('https://blog.renovationfind.com/wp-content/uploads/2023/12/AdobeStock_165510017-1024x683.jpeg');">
                 <div class="service-banner-content">
                     <h2>Exterior House Painting in Gillette, WY</h2>
                     <p>Boost your home's curb appeal and protect it from the elements with our durable exterior painting solutions.</p>
@@ -1080,7 +1100,7 @@
         </section>
 
         <section id="cabinet-painting" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/666666/FFFFFF?text=Cabinet+Painting+Gillette');">
+            <div class="service-banner" style="background-image: url('https://cdn.apartmenttherapy.info/image/upload/v1643744213/k/Edit/2022-02-Timeless-Kitchen-Design/Designed_by_Emily_Henderson_Design_Photo_by_Sara_Tramp_42.jpg');">
                 <div class="service-banner-content">
                     <h2>Cabinet Painting & Refinishing in Gillette, WY</h2>
                     <p>Revitalize your kitchen or bathroom with a fresh, modern look through our expert cabinet painting services.</p>
@@ -1123,7 +1143,7 @@
         </section>
 
         <section id="deck-fence-staining" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/777777/FFFFFF?text=Deck+Fence+Staining+Gillette');">
+            <div class="service-banner" style="background-image: url('https://transform.octanecdn.com/crop/3200x1800/https://octanecdn.com/advancedenginesites/advancedenginesites_335976451.jpeg');">
                 <div class="service-banner-content">
                     <h2>Deck & Fence Staining in Gillette, WY</h2>
                     <p>Protect and enhance your outdoor wooden structures with our professional staining and sealing services.</p>
@@ -1166,7 +1186,7 @@
         </section>
 
         <section id="drywall-repair-texturing" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/888888/FFFFFF?text=Drywall+Repair+Gillette');">
+            <div class="service-banner" style="background-image: url('https://www.bhg.com/thmb/79P-XHISlTkqZ4BhvjtSsr60WQU=/2000x0/filters:no_upscale():strip_icc()/how-to-patch-drywall-gray-wall-aadf75af0f5d4ec19704a770bd84efc2.jpg');">
                 <div class="service-banner-content">
                     <h2>Drywall Repair & Texturing in Gillette, WY</h2>
                     <p>Achieve perfectly smooth walls and ceilings, ready for a flawless paint finish, with our expert drywall services.</p>
@@ -1209,7 +1229,7 @@
         </section>
 
         <section id="pressure-washing" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/999999/FFFFFF?text=Pressure+Washing+Gillette');">
+            <div class="service-banner" style="background-image: url('https://mossdoctors.com/wp-content/uploads/2024/05/home-cleaning-block.webp');">
                 <div class="service-banner-content">
                     <h2>Professional Pressure Washing Services in Gillette, WY</h2>
                     <p>Prepare your surfaces for painting or simply refresh your home's exterior with our effective pressure washing.</p>
@@ -1252,7 +1272,7 @@
         </section>
 
         <section id="color-consultation" class="service-page-section">
-            <div class="service-banner" style="background-image: url('https://via.placeholder.com/1920x600/AAAAAA/FFFFFF?text=Color+Consultation+Gillette');">
+            <div class="service-banner" style="background-image: url('https://professionalpainting.co/wp-content/uploads/2023/12/free-color-consulting1-1170x600.png');">
                 <div class="service-banner-content">
                     <h2>Professional Color Consultation in Gillette, WY</h2>
                     <p>Find the perfect palette for your home with expert guidance from our experienced color consultants.</p>
@@ -1306,7 +1326,7 @@
                     <p>At Gillette Wyoming Residential Painting, we're not just applying paint; we're building relationships within our community. We are fully licensed and insured, giving you peace of mind that your property is in capable hands. Choose Gillette Wyoming Residential Painting for a dependable, professional, and friendly painting experience.</p>
                 </div>
                 <div class="about-image">
-                    <img src="https://via.placeholder.com/800x600/CCCCCC/333333?text=Gillette+Painting+Team+Working" alt="Gillette Wyoming Residential Painting Team working on a house exterior in Gillette, Wyoming">
+                    <img src="https://4.imimg.com/data4/UM/HW/MY-9733932/interior-painting-services-500x500.png" alt="Gillette Wyoming Residential Painting Team working on a house exterior in Gillette, Wyoming">
                 </div>
             </div>
         </section>
@@ -1617,6 +1637,86 @@
                     document.querySelectorAll('.star-rating input').forEach(input => input.checked = false);
                 } else {
                     alert('Please fill in your name, rating, and review message.');
+                }
+            });
+
+            // Paint Splash Effect Logic
+            let isDragging = false;
+            let lastSplashTime = 0;
+            const splashDelay = 50; // Milliseconds between splashes on drag
+
+            function getRandomColor() {
+                const hue = Math.floor(Math.random() * 360);
+                return `hsl(${hue}, 70%, 60%)`; // Vibrant, medium lightness
+            }
+
+            function createSplash(x, y) {
+                const splash = document.createElement('div');
+                splash.classList.add('paint-splash');
+
+                const size = Math.floor(Math.random() * 40) + 60; // Size between 60px and 100px
+                const borderRadius1 = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadius2 = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadius3 = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadius4 = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadiusA = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadiusB = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadiusC = Math.floor(Math.random() * 30) + 30; // 30-60
+                const borderRadiusD = Math.floor(Math.random() * 30) + 30; // 30-60
+
+                splash.style.cssText = `
+                    left: ${x - size / 2}px;
+                    top: ${y - size / 2}px;
+                    width: ${size}px;
+                    height: ${size}px;
+                    background-color: ${getRandomColor()};
+                    border-radius: ${borderRadius1}% ${borderRadius2}% ${borderRadius3}% ${borderRadius4}% / ${borderRadiusA}% ${borderRadiusB}% ${borderRadiusC}% ${borderRadiusD}%;
+                `;
+
+                document.body.appendChild(splash);
+
+                // Trigger the scale-up animation
+                requestAnimationFrame(() => {
+                    splash.classList.add('active');
+                });
+
+                // Start fade-out after 9 seconds (10s total duration including 1s fade)
+                setTimeout(() => {
+                    splash.style.opacity = '0'; // Start the CSS transition for opacity
+                }, 9000); // 9 seconds delay before starting the 1-second fade
+
+                // Remove element after total animation (10 seconds)
+                setTimeout(() => {
+                    splash.remove();
+                }, 10000); // 10 seconds total (9s delay + 1s fade)
+            }
+
+            document.addEventListener('mousedown', (e) => {
+                if (e.button === 0) { // Left click
+                    isDragging = true;
+                    createSplash(e.clientX, e.clientY); // Create one splash immediately on click
+                    lastSplashTime = Date.now();
+                }
+            });
+
+            document.addEventListener('mouseup', () => {
+                isDragging = false;
+            });
+
+            document.addEventListener('mousemove', (e) => {
+                if (isDragging) {
+                    const currentTime = Date.now();
+                    if (currentTime - lastSplashTime > splashDelay) {
+                        createSplash(e.clientX, e.clientY);
+                        lastSplashTime = currentTime;
+                    }
+                }
+            });
+
+            // Prevent default drag behavior on images/links if needed, though pointer-events: none should handle it for splashes
+            document.addEventListener('dragstart', (e) => {
+                if (e.target.classList.contains('paint-splash')) {
+                    e.preventDefault();
                 }
             });
         });
